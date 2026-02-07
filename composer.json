@@ -1,0 +1,8 @@
+{
+    "name": "dermasafe/certification-system",
+    "description": "Dermasafe Tattoo Certification System",
+    "require": {
+        "mpdf/mpdf": "^8.0",
+        "chillerlan/php-qrcode": "^5.0"
+    }
+} 
